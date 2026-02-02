@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File .specify/scripts/powershell/setup-plan.ps1 -Json)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File .specify/scripts/powershell/check-prerequisites.ps1 -Json)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File .specify/scripts/powershell/check-prerequisites.ps1 -Json -RequireTasks -IncludeTasks)",
+      "Bash(bash .specify/scripts/bash/create-phr.sh:*)",
+      "Bash(npm --version:*)",
+      "Bash(npm run dev)",
+      "Bash(npm install)",
+      "Bash(dir:*)",
+      "Bash(curl:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(python -m uvicorn:*)",
+      "Bash(tee:*)",
+      "Bash(timeout:*)",
+      "Bash(python:*)",
+      "Bash(taskkill:*)",
+      "Bash(gh repo create:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(npm run build:*)",
+      "Bash(pip install:*)",
+      "WebSearch",
+      "Bash(findstr:*)",
+      "Bash(tasklist:*)",
+      "Bash(node -e:*)",
+      "Skill(sp.specify)",
+      "Bash(git fetch:*)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/setup-plan.ps1\" -Json)"
+    ]
+  }
+}
